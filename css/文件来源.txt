@@ -1,0 +1,18 @@
+﻿
+此资源 仅来自 免费、公开的社区：哥特动漫王国：https://www.gtloli.gay  （全局翻墙 或 修改HOST进入）
+
+
+需要更多其他免费资源的可以去 https://www.gtloli.gay/H/ 自行下载.
+
+★哥特免翻墙直连的方法：
+打开电脑输入地址：C:\Windows\System32\drivers\etc\  找到HOST文件. 【或者打开火绒杀毒，点击安全工具再点击修改HOST文件.更方便快捷】
+
+双击HOST文件.打开方式选择用记事本打开.
+
+在文件中空白处添加：
+
+172.67.218.87 www.gtloli.gay
+104.16.42.30 www.gtloli.gay
+104.21.24.109 www.gtloli.gay
+
+然后保存.就可以直接连接哥特网站. 

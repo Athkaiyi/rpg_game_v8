@@ -1,0 +1,21 @@
+[
+null,
+{"id":1,"expanded":true,"name":"Qingxi Town","order":1,"parentId":0,"scrollX":1696,"scrollY":920.6666666666666},
+{"id":2,"expanded":true,"name":"旅馆 1F","order":5,"parentId":1,"scrollX":2278,"scrollY":1397},
+{"id":3,"expanded":false,"name":"旅馆 2F","order":6,"parentId":2,"scrollX":2278,"scrollY":1397},
+{"id":4,"expanded":false,"name":"武器商店","order":3,"parentId":1,"scrollX":2278,"scrollY":1397},
+{"id":5,"expanded":false,"name":"遗迹","order":14,"parentId":0,"scrollX":1708.5,"scrollY":1047.75},
+{"id":6,"expanded":false,"name":"森林","order":15,"parentId":5,"scrollX":1304,"scrollY":897.3333333333334},
+{"id":7,"expanded":false,"name":"护甲商店","order":4,"parentId":1,"scrollX":1066.909090909091,"scrollY":734.1818181818182},
+{"id":8,"expanded":false,"name":"城堡 1F","order":10,"parentId":1,"scrollX":1708.5,"scrollY":1047.75},
+{"id":9,"expanded":false,"name":"宅邸","order":7,"parentId":1,"scrollX":2278,"scrollY":1397},
+{"id":10,"expanded":false,"name":"民居 1","order":8,"parentId":1,"scrollX":2278,"scrollY":1397},
+{"id":11,"expanded":false,"name":"民居 2","order":9,"parentId":1,"scrollX":1066.909090909091,"scrollY":734.1818181818182},
+{"id":12,"expanded":false,"name":"杂货店","order":2,"parentId":1,"scrollX":2278,"scrollY":1397},
+{"id":13,"expanded":true,"name":"小村民居 1F","order":11,"parentId":8,"scrollX":1066.909090909091,"scrollY":734.1818181818182},
+{"id":14,"expanded":false,"name":"小村民居 2F","order":12,"parentId":13,"scrollX":832,"scrollY":640},
+{"id":15,"expanded":false,"name":"转移空间","order":13,"parentId":1,"scrollX":1708.5,"scrollY":1047.75},
+{"id":16,"expanded":true,"name":"幽冥殿 1F","order":16,"parentId":0,"scrollX":1696.5,"scrollY":1214.25},
+{"id":17,"expanded":false,"name":"幽冥殿 2F","order":17,"parentId":16,"scrollX":1696.5,"scrollY":1272.75},
+{"id":18,"expanded":false,"name":"幽冥殿 3F","order":18,"parentId":16,"scrollX":1049.4545454545455,"scrollY":945.8181818181819}
+]
